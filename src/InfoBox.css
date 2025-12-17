@@ -1,0 +1,11 @@
+.InfoBox
+{
+    text-align: center;
+    color: aqua;
+}
+
+.cardContainer
+{
+    display:flex;
+    justify-content: center;
+}
